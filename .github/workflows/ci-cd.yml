@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Parbaudit, vai eksiste students.md
         run: |
-          if [ ! -f Students.md ]; then
+          if [ ! -f students.md ]; then
             echo "Kļūda: fails students.md nav atrasts!"
             exit 1
           fi
