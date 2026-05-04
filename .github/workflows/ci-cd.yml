@@ -10,14 +10,14 @@ jobs:
     steps:
       - name: Lejupieladet repozitorija kodu
         uses: actions/checkout@v4
-      - name: Parbaudit, vai eksiste Students.md
+      - name: Parbaudit, vai eksiste students.md
         run: |
           if [ ! -f Students.md ]; then
-            echo "Kļūda: fails Students.md nav atrasts!"
+            echo "Kļūda: fails students.md nav atrasts!"
             exit 1
           fi
-      - name: Paradit Students.md saturu
-        run: cat Students.md
+      - name: Paradit students.md saturu
+        run: cat students.md
       - name: Testa solis
         run: echo "Parbaude veiksmigi izpildita"
       - name: Deploy (demo solis)
